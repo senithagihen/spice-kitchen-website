@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://spicekitchenbeliatta.pages.dev/sitemap.xml
